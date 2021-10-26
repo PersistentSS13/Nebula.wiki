@@ -47,6 +47,6 @@ The other option on the ACL is **parent account creation**. Normally, creation o
 #### Account Creation and Management.
 Account creation and management of its membership in groups is done solely through the Account Management modular computer program. Most of the functions of the account management program are self-explanatory, but below we will show a quick video showing how it may be used.
 
-https://cdn.discordapp.com/attachments/501254162210881538/902347570448310292/2021-10-25_20-06-05.mp4
+https://user-images.githubusercontent.com/20494662/138787461-40dda94e-97bd-49a4-8d5c-03ec30658dd6.mp4
 
 In this scenario, Bronte Lowe is the Chief Engineer of Corvetto Inc. His user account, with the login "bronte.lowe", has membership in the Engineering parent group, but not the Command parent group. Normally, he would not be able to access the network's ACL or the account servers on the network. However, because parent account creation and parent group submanagement are both enabled, he is easily able to create a new user account for the newly hired Atmospherics Technician John Briefly and add him as a member to the appropriate group.
