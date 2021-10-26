@@ -50,3 +50,24 @@ Account creation and management of its membership in groups is done solely throu
 https://user-images.githubusercontent.com/20494662/138787461-40dda94e-97bd-49a4-8d5c-03ec30658dd6.mp4
 
 In this scenario, Bronte Lowe is the Chief Engineer of Corvetto Inc. His user account, with the login "bronte.lowe", has membership in the Engineering parent group, but not the Command parent group. Normally, he would not be able to access the network's ACL or the account servers on the network. However, because parent account creation and parent group submanagement are both enabled, he is easily able to create a new user account for the newly hired Atmospherics Technician John Briefly and add him as a member to the appropriate group.
+
+#### Network Locks and Network IDs
+The final piece of the access puzzle lies with **network locks** and **network IDs**. Both of these objects bridge the gap between the new network access system and the familiar ID based access system. Network locks are producible at a fabricator, and are a stock part. This means that they can be installed into almost *any* machine in order to restrict access based off group membership. The UI of network locks can be seen below.
+
+![](https://cdn.discordapp.com/attachments/501254162210881538/902352499950878760/2021-10-25_20-26-27.png)
+![](https://cdn.discordapp.com/attachments/501254162210881538/902352675969040434/2021-10-25_20-27-15.png)
+
+Here we can see a few important options for access management. The **default device state** determines what the network lock will do if it loses connection to the network and can no longer verify access, either denying or allowing all access checks. The second option, **membership requirement mode** determines whether a checked account will require membership in all, or only one of the assigned groups. There is one important thing to note about assigning a parent group to a network lock - assigning a parent group to a network lock will permit ***any member of its child groups*** to access the lock, not only those who have direct membership in the parent group itself. In the example previously given, this means that a network lock with the parent group "Engineering" assigned would permit both Bronte Lowe and John Briefly to access the lock.
+
+In order to work, a network lock must have an account to check membership against. For remote access, modular computers allow you to log in to your account at will, and so this works relatively simply. However, for checking access physically, such as with an airlock, players will require a **network ID** on hand. Network IDs can be created at fabricators, and can be logged into a specific network and account using the 'Adjust Settings' verb.
+
+![](https://cdn.discordapp.com/attachments/501254162210881538/902355284859703296/2021-10-25_20-37-15.png)
+
+Once you have a network ID, simply place it into your ID slot and it'll work like any other ID. With this, your computer network has all the components you need to set up access for your station, ship, or inconveniently located Space Bar.
+## Tips and Tricks
+Ending on a few tips here to hopefully reduce frustration and keep things running smoothly
+* Don't forget to lock your mainframes and ACL with a network lock once the basics of your setup are done. Enterprising criminals can do a lot of damage if you don't keep your secure files...secure
+* Strike a balance between security and convenience. While networks can be made quite durable, power outages and sabotage can create a lot of chaos if every door on your station is locked by default. Make use of the ALLOW_ALL default option when you can.
+* Be creative. Accounts can be created not only for characters, but abstract entities. Sending e-mails to your workers or faction members might be better handled from the Management Department account, rather than the personal account of your CEO/Warlord/Grand Poobah. Furthermore, money accounts and others will eventually be tied to computer network accounts, which makes abstract accounts all the more useful.
+
+Computer Networks are still a work in progress. There's a lot of features I couldn't cover in depth here which I hope players explore, and which I and other folks at Nebula are looking forward to expanding. That said, if you encounter any bugs or unwieldy aspects of the system, please report them to NataKilar!
