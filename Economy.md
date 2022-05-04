@@ -12,6 +12,11 @@ Trade beacons are physical objects that exist on a zlevel and provide access to 
 
 Some trade beacons represent permanent Import/Export opportunities that provide a consistent money faucet and sink for players as they can be relied upon as a way to make money and obtain resources. Permanent trade beacons may become strategic locations for space stations, ships and shuttles to park around. The margins on Exports and the profits on Imports should be very thin for these permanent beacons, to encourage Player to player commerce and people seeking out rarer, temporary opportunities.
 
+**Temporary Trade Beacon**
+
+As a random event, temporary trade beacons are generated on open tiles of the overmap. These temporary trade beacons could come with a zlevel so they could be physically visited, but they could also exist merely as an abstraction on the overmap. They provide better 
+
+
 **Network Exports**
 
 Organizations can
