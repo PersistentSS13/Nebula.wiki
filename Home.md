@@ -1,1 +1,3 @@
-Welcome to the Nebula wiki!
+## Persistence Outreach 13
+
+### [Discord](https://discord.gg/FRbPVjEPbp)
