@@ -8,4 +8,6 @@ Ships and shuttles can move around the system map to discover and visit location
 
 _Further System Map Mechanics should be documented here_
 
-## Planet Outreach
+## [Planet Outreach](https://github.com/PersistentSS13/Nebula/wiki/Planet-Outreach)
+
+The planet that all players start on. Has a trade beacon and several mining zlevels.
