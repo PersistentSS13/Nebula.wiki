@@ -10,4 +10,12 @@ _Further System Map Mechanics should be documented here_
 
 ## [Planet Outreach](https://github.com/PersistentSS13/Nebula/wiki/Planet-Outreach)
 
-The planet that all players start on. Has a trade beacon and several mining zlevels.
+The planet that all players start on. Has a trade beacon and several mining zlevels. Chlorine Atmosphere means that EVA is required outside of the Outpost.
+
+## System Star
+
+At the center of the system map is a large star.
+
+## Asteroid Belt
+
+Orbiting close to the system star is a large belt of asteroids which form a ring around the star. These plentiful asteroids contain mostly basic materials
