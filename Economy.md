@@ -23,6 +23,10 @@ Networks can construct their own trade beacon on board custom ships and space st
 
 ### Opportunities
 
+Every character will periodically be given tasks to complete that send them to the far corners of the System to fulfil objectives that are assigned to them based on their chosen skills. The design objective of these opportunities is to give new players a way to meaningfully engage with the world by giving them tasks that often require cooperation with other players. Smaller parties of players can progress their characters by collectively completing their assigned opportunities. 
+
+**Exploration Opportunity**
+
 
 
 ## Making Materials
