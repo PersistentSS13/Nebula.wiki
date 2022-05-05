@@ -11,3 +11,5 @@ The outpost may be developed continually by the players that are operating on th
 ### Outreach Colonial Administration (Proposed)
 
 The OAC is a Network that is predeveloped by admins prior to launch. Its purpose is to add identity and guidance to the new player experience while using in character mechanics to maintain the stable operation of the Outreach Outpost. 
+_The structure of the OCA needs further design and development._
+
