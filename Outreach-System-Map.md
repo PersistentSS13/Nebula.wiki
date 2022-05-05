@@ -18,4 +18,8 @@ At the center of the system map is a large star.
 
 ## Asteroid Belt
 
-Orbiting close to the system star is a large belt of asteroids which form a ring around the star. These plentiful asteroids contain mostly basic materials
+Orbiting close to the system star is a large belt of asteroids which form a ring around the star. These plentiful asteroids contain mostly basic materials and are easily available to be mined through an orbital mining platform.
+
+## Planet Secundus (Proposed)
+
+A secondary planet with a biome that contrasts Outreach. It has its own mining zlevels that have rarer materials than Outreach, but it is also more dangerous.
