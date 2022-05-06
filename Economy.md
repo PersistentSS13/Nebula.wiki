@@ -27,9 +27,20 @@ Every character will periodically be given tasks to complete that send them to t
 
 **Exploration Opportunity**
 
+This tasks the character with visiting one or more data beacons spread across the planets and space installations in the Outreach Star System. The ruins where these data beacons are located are often infested with hostile lifeforms. 
+
+**Bounty Opportunity**
+
+This tasks the character with hunting down a certain number of hostile lifeforms. Hostile lifeforms are often exclusive to certain regions in space, and so this may require traveling to a specific zlevel.
+
+**Trade Opportunity**
+
+The character is presented with a unique, small scale trade opportunity at one of the permanent beacons. This opportunity is only available and can only be filled by this specific character.
+
 
 
 ## Making Materials
+
 
 
 
