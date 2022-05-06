@@ -47,6 +47,6 @@ The character is presented with a unique, small scale trade opportunity at one o
 
 Outreach has several underground mining levels where basic construction materials can be obtained. The following materials can be obtained through Outreach surface mining
 
-_List all available materials _
+_List all available materials here._
 
 
