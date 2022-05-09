@@ -49,4 +49,8 @@ Outreach has several underground mining levels where basic construction material
 
 _List all available materials here._
 
+**Space Mining**
+
+Asteroids can be harvested for ice and ore of various rarities. These asteroids hold different materials in different quadrants of space.
+
 
